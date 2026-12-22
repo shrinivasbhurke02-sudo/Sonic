@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">SONIC AI</string>
+    <string name="accessibility_service_label">SONIC AI Screen Control</string>
+    <string name="accessibility_service_summary">Read visible screen text and perform requested taps, scrolls, or typing</string>
+    <string name="accessibility_service_description">Enables SONIC AI to read accessible on-screen text and controls when you ask, and perform user-authorized navigation, taps, scrolling, typing, and screenshot capture. SONIC AI never acts without your permission.</string>
+    <string name="notification_listener_label">SONIC AI Message Reader</string>
+    <string name="voice_channel_name">SONIC AI Voice Service</string>
+    <string name="voice_channel_desc">Shows when SONIC AI background microphone listening is active</string>
+    <string name="voice_service_title">SONIC AI is listening</string>
+    <string name="voice_service_text_wake">Waiting for wake word "Hey Sonic"</string>
+    <string name="voice_service_text_active">Active voice listening enabled</string>
+    <string name="action_stop_listening">Stop</string>
+    <string name="cd_sonic_orb">SONIC AI voice orb</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_attach_image">Attach image for analysis</string>
+    <string name="cd_voice_toggle">Toggle voice listening</string>
+    <string name="cd_interrupt_speech">Stop speaking</string>
+    <string name="cd_open_history">Open conversation history</string>
+    <string name="cd_copy_code">Copy code</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_header_art">Futuristic acoustic waveform background</string>
+    <string name="cloud_privacy_badge">Cloud AI Active</string>
+    <string name="local_only_badge">On-Device Only</string>
+</resources>

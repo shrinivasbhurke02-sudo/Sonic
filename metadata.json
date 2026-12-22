@@ -1,0 +1,6 @@
+{
+  "name": "SONIC AI",
+  "description": "Futuristic voice-controlled Android AI assistant with multilingual Gemini conversation, phone automation, Accessibility screen analysis, WhatsApp drafting, and coding workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
